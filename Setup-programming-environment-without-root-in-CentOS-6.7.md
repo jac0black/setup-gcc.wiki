@@ -12,7 +12,11 @@ Create a folder to hold all the downloads.
 
 Building GCC requires GMP 4.2+, MPFR 2.4.0+ and MPC 0.8.0+.
 
-##Download and compile GMP 4.2
+##Step 2.1: Download and compile GMP 4.2
+
+##Step 2.1: Download and compile MPFR 2.4.0
+
+##Step 2.1: Download and compile MPC 0.8.0
 
 #STEP 3: Compile gcc-4.9.3
 ## download the gcc-4.9.3 source code from https://gcc.gnu.org/
