@@ -1,6 +1,10 @@
-#STEP 1: Create a folder which holds all the specified tools, libraries, headers, documents, etc.
+#STEP 1: Create necessory folders
+Create a folder which holds all the specified tools, libraries, headers, documents, etc.
+
     $ mkdir $HOME/tools
+
 Create a folder to hold all the downloads.
+
     $ mkdir $HOME/Downloads
 
 #STEP 2: Compile gcc-4.9.3
